@@ -74,6 +74,7 @@ h1,h2{font-weight:700;letter-spacing:-.06em;text-wrap:balance}
 .cap h2,.cap h3{font-size:clamp(1.6rem,2.4vw,2.1rem);font-weight:600;line-height:1.05;letter-spacing:-.05em}
 .card a:hover h2,.card a:hover h3{color:var(--orbit)}
 .cap p{margin-top:8px;font-size:15px;line-height:1.4;color:var(--steel)}
+.cap .credit{margin-top:4px;font-size:13px}
 .cap .say{max-width:52ch;margin-top:10px;font-size:17px;line-height:1.5;color:var(--ink)}
 
 /* All projects */
