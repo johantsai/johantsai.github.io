@@ -74,6 +74,7 @@ h1,h2{font-weight:700;letter-spacing:-.06em;text-wrap:balance}
 .cap h2,.cap h3{font-size:clamp(1.6rem,2.4vw,2.1rem);font-weight:600;line-height:1.05;letter-spacing:-.05em}
 .card a:hover h2,.card a:hover h3{color:var(--orbit)}
 .cap p{margin-top:8px;font-size:15px;line-height:1.4;color:var(--steel)}
+.cap .say{max-width:52ch;margin-top:10px;font-size:17px;line-height:1.5;color:var(--ink)}
 
 /* All projects */
 .all{padding:64px 0 80px}
@@ -105,6 +106,17 @@ h1,h2{font-weight:700;letter-spacing:-.06em;text-wrap:balance}
 .photo img{width:100%;height:auto}
 .line .photo{border:1px solid var(--line);background:#fff}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,44px) 32px}
+.deck-top{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:48px;margin-bottom:16px}
+.deck-nav{flex:none;display:flex;align-items:center;gap:8px}.deck-nav[hidden]{display:none}
+.deck-nav span{white-space:nowrap;margin-right:8px;font-size:15px;color:var(--steel);font-variant-numeric:tabular-nums}
+.deck-nav button{display:grid;place-items:center;width:48px;height:48px;padding:0;border:1px solid var(--line);border-radius:50%}
+.deck-nav button:hover{border-color:var(--orbit);color:var(--small)}
+.deck-nav button:disabled{opacity:.35;cursor:default;border-color:var(--line);color:inherit}
+.strip{display:flex;gap:24px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding-bottom:14px;scrollbar-width:thin;scrollbar-color:var(--steel) transparent}
+.strip li{flex:0 0 76%;scroll-snap-align:start}
+.strip li:last-child{scroll-snap-align:end}
+.strip a{display:block}
+.strip :focus-visible{outline-offset:-3px}
 .side,.crop{margin-left:calc((100% - var(--gap))/3 + var(--gap))}
 .crop .photo img{aspect-ratio:4/3;object-fit:cover}
 figcaption{margin-top:10px;font-size:15px;line-height:1.5;color:var(--steel)}
@@ -151,6 +163,7 @@ th,td{padding:11px 0 11px 10px;border-bottom:1px solid var(--line);text-align:ri
 th:first-child,td:first-child{padding-left:0;text-align:left}
 thead th,thead td{border-bottom:2px solid var(--ink);color:var(--steel)}
 .new th,.new td{font-weight:700}
+.places{table-layout:fixed}
 .said th,.said td{vertical-align:top}
 .said th:last-child,.said td:last-child{width:52%;padding-left:28px;text-align:left}
 .bd p+table,table+table{margin-top:36px}
@@ -189,6 +202,8 @@ thead th,thead td{border-bottom:2px solid var(--ink);color:var(--steel)}
   .all{padding:48px 0 64px}
   .filter button{padding:0 13px;font-size:14px}
   .side,.crop{margin-left:0}
+  .strip{gap:14px}.strip li{flex-basis:88%}
+  .places{font-size:12.5px;line-height:1.35}
   .facts{grid-template-columns:1fr 1fr;gap:18px 20px}
   .nums{grid-template-columns:1fr;gap:20px}
   .nums dd{font-size:2.3rem}
@@ -201,5 +216,5 @@ thead th,thead td{border-bottom:2px solid var(--ink);color:var(--steel)}
   .pager{font-size:15px}
   .foot .frame{padding-top:48px}
 }
-@media (max-width:360px){.top nav .ic{display:none}.top nav{font-size:13px}}
+@media (max-width:360px){.places{font-size:11px}.top nav .ic{display:none}.top nav{font-size:13px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.go{transition:none}}
