@@ -104,6 +104,7 @@ h1,h2{font-weight:700;letter-spacing:-.06em;text-wrap:balance}
 .photo{overflow:hidden;border-radius:4px;background:var(--lavender)}
 .photo img{width:100%;height:auto}
 .line .photo{border:1px solid var(--line);background:#fff}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,44px) 32px}
 .side,.crop{margin-left:calc((100% - var(--gap))/3 + var(--gap))}
 .crop .photo img{aspect-ratio:4/3;object-fit:cover}
 figcaption{margin-top:10px;font-size:15px;line-height:1.5;color:var(--steel)}
@@ -183,7 +184,7 @@ thead th,thead td{border-bottom:2px solid var(--ink);color:var(--steel)}
   .intro{padding:40px 0}
   .big .art{aspect-ratio:1.4}
   .big .go{width:58px;height:58px;right:16px;bottom:16px}
-  .two,.grid,.me,.board{grid-template-columns:minmax(0,1fr)}
+  .two,.grid,.me,.board,.pair{grid-template-columns:minmax(0,1fr)}
   .me{margin-top:64px;padding-bottom:64px}
   .all{padding:48px 0 64px}
   .filter button{padding:0 13px;font-size:14px}
